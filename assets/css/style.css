@@ -1,0 +1,45 @@
+/* ==========================================================================
+   SABOR ENCANTADO - folha de estilo (CSS)
+   --------------------------------------------------------------------------
+   O QUE E ISTO?
+   Aqui fica TODA a aparencia da pagina: cores, tamanhos, espacos e o
+   formato dos cartoes de produto. Antes este CSS estava misturado dentro
+   do index.php; agora ele mora num arquivo proprio, o que deixa o codigo
+   mais facil de achar, de mudar e de reaproveitar.
+
+   COMO FUNCIONA?
+   O arquivo index.php carrega este CSS com a linha:
+       <link rel="stylesheet" href="assets/css/style.css">
+   O caminho '../img/capa.jpg' significa: "volte uma pasta (de css para
+   assets) e entre na pasta img". E o arquivo se chama .jpg porque a
+   imagem e, de verdade, um JPEG (antes ela se chamava .png, o que estava
+   errado e so funcionava por sorte).
+   ========================================================================== */
+
+body { 
+            background-color: #f8f9fa; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+        }
+        .hero-banner { 
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('../img/capa.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white; 
+            padding: 50px 20px; 
+            border-radius: 0 0 20px 20px; 
+            text-shadow: 0 2px 4px rgba(0,0,0,0.6);
+        }
+        .card-produto { 
+            border: none; 
+            border-radius: 12px; 
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05); 
+        }
+        .badge-cat { 
+            background-color: #fff3e0; 
+            color: #e65100; 
+            font-weight: 600; 
+        }
+        .cart-fixed { 
+            position: sticky; 
+            top: 20px; 
+        }
